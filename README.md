@@ -1,14 +1,57 @@
-# Виталий
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/poseidonnn0/poseidonnn0/main/assets/profile/header-mobile.svg">
+    <img src="assets/profile/header.svg" alt="Виталий, Full-stack Analyst (SA / BA), более 5 лет в IT" width="100%">
+  </picture>
+</p>
 
-**Full-stack Analyst (SA / BA)**
+<p align="center">
+  <a href="https://t.me/vitaliyKLD"><img src="assets/profile/telegram.svg" alt="Telegram"></a>
+  <a href="https://vk.com/vitalitop"><img src="assets/profile/vk.svg" alt="ВКонтакте"></a>
+</p>
+
+## 👋 Обо мне
 
 В IT более 5 лет. Сейчас работаю системным аналитиком в компании «Вебби». Совмещаю системный и бизнес-анализ, имею опыт управления IT-проектами. Работаю с полным циклом аналитики: от выявления бизнес-потребностей и моделирования процессов до проектирования архитектурных взаимодействий, API-контрактов, моделей данных и сопровождения разработки и приёмки. Основной фокус - системный анализ, интеграции и сложная бизнес-логика.
 
 Учусь на 2-м курсе магистратуры БФУ им. И. Канта по направлению «Прикладная математика и информатика». Мой профиль - «Перспективные методы искусственного интеллекта в анализе данных».
 
-[Telegram](https://t.me/vitaliyKLD) | [ВКонтакте](https://vk.com/vitalitop)
+## 🛠️ Технологии и инструменты
 
-## Опыт работы
+### API и системные интеграции
+![REST API](assets/profile/restapi.svg) ![OpenAPI](assets/profile/openapi.svg) ![Swagger](assets/profile/swagger.svg) ![Postman](assets/profile/postman.svg) ![WebSocket](assets/profile/websocket.svg) ![Apache Kafka](assets/profile/apachekafka.svg)
+
+SOAP, HTTP, JSON, XML, XSD, JWT. Аналитика межсистемного обмена и приёмочных испытаний через СМЭВ 3.0.
+
+### Данные и базы данных
+![SQL](assets/profile/sql.svg) ![PostgreSQL](assets/profile/postgresql.svg) ![DBeaver](assets/profile/dbeaver.svg)
+
+Моделирование реляционных БД; базовый опыт MySQL и Microsoft SQL Server.
+
+### Аналитика и прототипирование
+![BPMN 2.0](assets/profile/bpmn.svg) ![UML](assets/profile/uml.svg) ![Figma](assets/profile/figma.svg) ![Miro](assets/profile/miro.svg) ![Unidraw](assets/profile/unidraw.svg) ![draw.io](assets/profile/diagramsdotnet.svg) ![Mermaid](assets/profile/mermaid.svg)
+
+FigJam, ERD, диаграммы последовательности и состояний, AS-IS / TO-BE, User Story, Use Case, CJM.
+
+### Редакторы, IDE и командная работа
+![VS Code](assets/profile/vscode.svg) ![Visual Studio](assets/profile/visualstudio.svg) ![PyCharm](assets/profile/pycharm.svg)<br>
+![Git](assets/profile/git.svg) ![GitHub](assets/profile/github.svg) ![GitLab](assets/profile/gitlab.svg) ![Jira](assets/profile/jira.svg) ![YouTrack](assets/profile/youtrack.svg) ![Confluence](assets/profile/confluence.svg)
+
+PowerShell, Markdown, kubectl (тестовый контур и port-forward), Microsoft Excel, Word, PowerPoint.
+
+### Корпоративные системы
+
+Битрикс24, 1С (документооборот).
+
+### Разработка и Data Science
+![Python](assets/profile/python.svg) ![C++](assets/profile/cplusplus.svg) ![Jupyter](assets/profile/jupyter.svg) ![Google Colab](assets/profile/googlecolab.svg)<br>
+![LightGBM](assets/profile/lightgbm.svg) ![PyTorch](assets/profile/pytorch.svg) ![OpenCV](assets/profile/opencv.svg) ![YOLO](assets/profile/yolo.svg) ![Flask](assets/profile/flask.svg)
+
+SQL, Java (учебный опыт), pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Ultralytics YOLO, MTCNN, CUDA, SQLAlchemy, HTML, CSS, JavaScript, Jinja2, Chart.js.
+
+Опыт в Data Science, компьютерном зрении и веб-разработке получен в собственных учебных проектах и на хакатоне; C++ и CUDA также применял в коммерческой разработке.
+
+## 💼 Опыт работы
 
 ### Вебби (текущее место работы)
 
@@ -60,26 +103,7 @@
 
 Дорабатывал ПО на C++, исправлял ошибки и применял CUDA для обработки изображений на GPU.
 
-## Технологии и инструменты
-
-| Направление | Стек |
-|---|---|
-| **Системная интеграция и API** | REST API, SOAP, HTTP, WebSocket, Apache Kafka, OpenAPI, Swagger, Postman, JSON, XML, XSD, JWT |
-| **Базы данных** | SQL, PostgreSQL, DBeaver, моделирование реляционных БД; базовый опыт MySQL и Microsoft SQL Server |
-| **Проектирование и моделирование** | UML, BPMN 2.0, ERD, диаграммы последовательности и состояний, AS-IS / TO-BE, User Story, Use Case, CJM |
-| **Визуальное моделирование** | Figma, FigJam, Miro, Unidraw, draw.io, Mermaid |
-| **Редакторы и IDE** | Visual Studio Code (VS Code), Visual Studio, PyCharm, Jupyter Notebook, Google Colab |
-| **Версионирование и тестовые среды** | Git, GitHub, GitLab, PowerShell, kubectl (работа с тестовым контуром и port-forward) |
-| **Управление проектами и документация** | Jira, YouTrack, Confluence, Markdown, Microsoft Excel, Word, PowerPoint |
-| **Корпоративные системы и интеграции** | Битрикс24, 1С (документооборот), СМЭВ 3.0 (аналитика обмена и приёмочных испытаний) |
-| **Языки программирования** | Python, C++, SQL; Java - учебный опыт |
-| **Data Science и машинное обучение** | pandas, NumPy, scikit-learn, LightGBM, Matplotlib, Seaborn |
-| **Компьютерное зрение и GPU** | OpenCV, Ultralytics YOLO, PyTorch, MTCNN, CUDA |
-| **Разработка веб-приложений** | Flask, SQLAlchemy, HTML, CSS, JavaScript, Jinja2, Chart.js |
-
-Опыт в Data Science, компьютерном зрении и веб-разработке получен в собственных учебных проектах и на хакатоне; C++ и CUDA также применял в коммерческой разработке.
-
-## Мои проекты на GitHub
+## 🚀 Мои проекты на GitHub
 
 - [Анализ загрузки коворкинга](https://github.com/poseidonnn0/Diplom). Разработал сервис на Python, который по видео считает людей в каждой зоне и показывает среднюю загрузку по часам и дням недели. Использовал YOLO, OpenCV, Flask и PostgreSQL.
 - [Baltic Alfa Hack](https://github.com/poseidonnn0/RP_Hahaton/blob/main/model.ipynb). Вышел в финал хакатона. Обучил классификатор LightGBM на данных о банковских операциях, качество оценивал по ROC AUC.

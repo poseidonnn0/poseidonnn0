@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-label="Виталий, Full-stack Analyst (SA / BA), более 5 лет в IT">
+<title>Виталий | Full-stack Analyst (SA / BA)</title>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b1325"/><stop offset="0.62" stop-color="#192d4a"/><stop offset="1" stop-color="#29244e"/></linearGradient><linearGradient id="glow"><stop stop-color="#6cd6f6"/><stop offset="1" stop-color="#a494ff"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#adbcf7" stroke-opacity=".065"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="290" rx="20" fill="url(#bg)" stroke="#4b527a" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="290" rx="20" fill="url(#grid)"/>
+<path d="M0 273H1200" stroke="url(#glow)" stroke-opacity=".6" stroke-width="2"/>
+<path d="M745 23H1125V65M784 270V235H1150M720 145H805" stroke="#7ea2ed" stroke-opacity=".23" fill="none" stroke-width="2"/>
+<g fill="#78d3ff"><circle cx="745" cy="23" r="3"/><circle cx="1125" cy="65" r="3"/><circle cx="784" cy="270" r="3"/><circle cx="1150" cy="235" r="3"/></g>
+<rect x="55" y="40" width="204" height="28" rx="14" fill="#1e3c56" stroke="#477799"/><text x="157" y="59" font-family="Arial, sans-serif" text-anchor="middle" font-size="13" font-weight="bold" letter-spacing="1.5" fill="#a9eaff">SYSTEMS ANALYSIS</text>
+<text x="53" y="129" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="#f8fbff">Виталий</text>
+<text x="55" y="177" font-family="Arial, sans-serif" font-size="39" font-weight="bold" fill="url(#glow)">Full-stack Analyst</text>
+<text x="57" y="208" font-family="Arial, sans-serif" font-size="19" letter-spacing=".5" fill="#a7b9d9">Бизнес-требования, системы, интеграции</text>
+<g font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">
+<rect x="55" y="228" width="145" height="33" rx="7" fill="#253b55" stroke="#426681"/><text x="127.5" y="249" fill="#c5eafb">5+ лет в IT</text>
+<rect x="213" y="228" width="107" height="33" rx="7" fill="#293451" stroke="#605b88"/><text x="266.5" y="249" fill="#d5cdff">SA / BA</text>
+<rect x="333" y="228" width="145" height="33" rx="7" fill="#243551" stroke="#52658e"/><text x="405.5" y="249" fill="#d2e1ff">Вебби</text></g>
+<g transform="translate(795 43)">
+<rect width="342" height="207" rx="17" fill="#0c172d" fill-opacity=".72" stroke="#6476ab" stroke-width="1.5"/>
+<text x="27" y="34" fill="#9bb5e2" font-family="Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="2">ANALYTICS FLOW</text>
+<g font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#d7e5ff">
+<rect x="25" y="56" width="124" height="51" rx="9" fill="#21375a" stroke="#557faf"/><text x="87" y="77" text-anchor="middle">WHAT</text><text x="87" y="95" text-anchor="middle" font-size="12" font-weight="normal" fill="#a9c5e7">Business</text>
+<rect x="191" y="56" width="124" height="51" rx="9" fill="#322e60" stroke="#8179b1"/><text x="253" y="77" text-anchor="middle">HOW</text><text x="253" y="95" text-anchor="middle" font-size="12" font-weight="normal" fill="#c8bdfa">Systems</text>
+<path d="M149 81.5H191 M87 107V129H171 M253 107V129H171V143" fill="none" stroke="url(#glow)" stroke-width="2"/>
+<circle cx="171" cy="129" r="4" fill="#9cbbff"/>
+<rect x="78" y="143" width="186" height="42" rx="8" fill="#243855" stroke="#7ca7de"/><text x="171" y="169" text-anchor="middle" font-size="15">APIs / Data / Flows</text>
+</g></g></svg>
